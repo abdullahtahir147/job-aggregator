@@ -1,7 +1,7 @@
 # Shortlist
 
-**Run ID:** `18df583aac32`
-**Generated:** 2026-12-08T21:14:35Z
+**Run ID:** `73ae0ff464f3`
+**Generated:** 2026-12-09T23:57:40Z
 **Top N:** 25
 **UK only:** True
 **Excluded seniority:** intern, graduate, apprentice, junior
@@ -18,31 +18,31 @@
 | 3 | OpenAI | Applied AI Architect, Large Enterprise | London, UK | 0d | 13 | 6 | +7 | [Apply](https://jobs.ashbyhq.com/openai/557dd2ec-db6c-49b1-a0aa-193007ebd5b6) | title match: 'applied ai'; title match: 'ai architect'; very recent (0d) |
 | 4 | Braze | AI Architect | London | 0d | 12 | 1 | +11 | [Apply](https://job-boards.greenhouse.io/braze/jobs/8365269) | title match: 'ai architect'; exclude kw: 'platform'; very recent (0d) |
 | 5 | Databricks | AI Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002) | title match: 'forward deployed'; very recent (0d) |
-| 6 | Databricks | Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8921476002) | title match: 'forward deployed'; very recent (0d) |
-| 7 | Databricks | Forward Deployed Engineering - Senior Architect | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8656202002) | title match: 'forward deployed'; very recent (0d) |
-| 8 | Databricks | Forward Deployed Software Engineering Manager | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002) | title match: 'forward deployed'; very recent (0d) |
-| 9 | Databricks | Senior Engagement Manager, Forward Deployed Engineering | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002) | title match: 'forward deployed'; very recent (0d) |
-| 10 | Databricks | Senior Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002) | title match: 'forward deployed'; very recent (0d) |
-| 11 | Databricks | Senior Manager, AI Forward Deployed Engineering - London | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002) | title match: 'forward deployed'; very recent (0d) |
-| 13 | Notion | Manager, Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/notion/0439c4a6-7a8e-4ffa-8cfd-28ce373acbd5) | title match: 'forward deployed'; very recent (0d) |
-| 14 | Notion | Forward Deployed Architect | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/notion/7a044182-7787-47cd-b8eb-18ebf5642ed4) | title match: 'forward deployed'; very recent (0d) |
-| 15 | OpenAI | Applied AI Engineering Manager, Startups | Greenfield | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b) | title match: 'applied ai'; very recent (0d) |
-| 16 | OpenAI | Manager, Forward Deployed Engineering - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560) | title match: 'forward deployed'; very recent (0d) |
-| 17 | OpenAI | Applied AI Engineer, Digital Natives | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294) | title match: 'applied ai'; very recent (0d) |
-| 18 | OpenAI | Forward Deployed Engineer - London (Spanish-speaking) | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706) | title match: 'forward deployed'; very recent (0d) |
-| 19 | OpenAI | Applied AI Delivery Lead - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85) | title match: 'applied ai'; very recent (0d) |
-| 20 | OpenAI | Applied AI Engineering Manager, Startups | Core | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/ceca6916-b8d8-42cc-a32a-c27e06744b31) | title match: 'applied ai'; very recent (0d) |
-| 21 | OpenAI | Forward Deployed Engineer (FDE), Cyber - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4) | title match: 'forward deployed'; very recent (0d) |
-| 22 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed'; very recent (0d) |
-| 23 | Palantir | Forward Deployed Reliability Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/5a99fe16-1bda-4313-ace2-a11ea6e58f0c) | title match: 'forward deployed'; very recent (0d) |
-| 24 | Palantir | Forward Deployed Software Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850) | title match: 'forward deployed'; very recent (0d) |
-| 25 | Palantir | Forward Deployed Software Engineer - UK Government | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152) | title match: 'forward deployed'; very recent (0d) |
+| 6 | Databricks | Forward Deployed Engineering - Senior Architect | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8656202002) | title match: 'forward deployed'; very recent (0d) |
+| 7 | Databricks | Forward Deployed Software Engineering Manager | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002) | title match: 'forward deployed'; very recent (0d) |
+| 8 | Databricks | Senior Engagement Manager, Forward Deployed Engineering | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002) | title match: 'forward deployed'; very recent (0d) |
+| 9 | Databricks | Senior Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002) | title match: 'forward deployed'; very recent (0d) |
+| 10 | Databricks | Senior Manager, AI Forward Deployed Engineering - London | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002) | title match: 'forward deployed'; very recent (0d) |
+| 12 | Notion | Manager, Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/notion/0439c4a6-7a8e-4ffa-8cfd-28ce373acbd5) | title match: 'forward deployed'; very recent (0d) |
+| 13 | Notion | Forward Deployed Architect | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/notion/7a044182-7787-47cd-b8eb-18ebf5642ed4) | title match: 'forward deployed'; very recent (0d) |
+| 14 | OpenAI | Applied AI Engineering Manager, Startups | Greenfield | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b) | title match: 'applied ai'; very recent (0d) |
+| 15 | OpenAI | Manager, Forward Deployed Engineering - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560) | title match: 'forward deployed'; very recent (0d) |
+| 16 | OpenAI | Applied AI Engineer, Digital Natives | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294) | title match: 'applied ai'; very recent (0d) |
+| 17 | OpenAI | Forward Deployed Engineer - London (Spanish-speaking) | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706) | title match: 'forward deployed'; very recent (0d) |
+| 18 | OpenAI | Applied AI Delivery Lead - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85) | title match: 'applied ai'; very recent (0d) |
+| 19 | OpenAI | Applied AI Engineering Manager, Startups | Core | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/ceca6916-b8d8-42cc-a32a-c27e06744b31) | title match: 'applied ai'; very recent (0d) |
+| 20 | OpenAI | Forward Deployed Engineer (FDE), Cyber - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4) | title match: 'forward deployed'; very recent (0d) |
+| 21 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed'; very recent (0d) |
+| 22 | Palantir | Forward Deployed Reliability Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/5a99fe16-1bda-4313-ace2-a11ea6e58f0c) | title match: 'forward deployed'; very recent (0d) |
+| 23 | Palantir | Forward Deployed Software Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850) | title match: 'forward deployed'; very recent (0d) |
+| 24 | Palantir | Forward Deployed Software Engineer - UK Government | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152) | title match: 'forward deployed'; very recent (0d) |
+| 25 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | title match: 'forward deployed'; very recent (0d) |
 
 ### PRODUCT_GROWTH_DATA (1)
 
 | # | Company | Title | Location | Age | Score | Base | Δ | Link | Reason |
 |---|---------|-------|----------|-----|-------|------|---|------|--------|
-| 12 | GitLab | Data Scientist, Enterprise Analytics | Remote, United Kingdom | 0d | 10 | 5 | +5 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) | title match: 'data scientist'; keyword: 'experiment'; keyword: 'experimentation' (+3 more); very recent (0d) |
+| 11 | GitLab | Data Scientist, Enterprise Analytics | Remote, United Kingdom | 0d | 10 | 5 | +5 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) | title match: 'data scientist'; keyword: 'experiment'; keyword: 'experimentation' (+3 more); very recent (0d) |
 
 ---
 _Generated by job-aggregator shortlist_
