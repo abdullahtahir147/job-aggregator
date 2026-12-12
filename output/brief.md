@@ -1,7 +1,7 @@
 # Job Brief
 
-**Run:** `2fbcc8508c48` | 2026-12-11T02:27:04Z
-**Companies:** 133 | **Jobs:** 12896 | **New:** 11418 | **New UK:** 820 | **Unknown ATS:** 18
+**Run:** `386f14ce7d80` | 2026-12-12T02:18:35Z
+**Companies:** 133 | **Jobs:** 12943 | **New:** 11482 | **New UK:** 829 | **Unknown ATS:** 18
 **Freshness filter:** <= 7d | **Filtered out by age:** 13
 
 ## Apply Now
