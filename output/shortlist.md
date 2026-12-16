@@ -1,7 +1,7 @@
 # Shortlist
 
-**Run ID:** `fed94f602f36`
-**Generated:** 2026-12-16T04:13:09Z
+**Run ID:** `51f31c887da0`
+**Generated:** 2026-12-16T19:22:23Z
 **Top N:** 25
 **UK only:** True
 **Excluded seniority:** intern, graduate, apprentice, junior
@@ -19,7 +19,7 @@
 | 4 | OpenAI | Applied AI Architect, OpenAI for Government | London, UK | 0d | 13 | 6 | +7 | [Apply](https://jobs.ashbyhq.com/openai/c8eda1e9-10f9-4fc8-b88a-042ea6751d5b) | title match: 'applied ai'; title match: 'ai architect'; very recent (0d) |
 | 5 | OpenAI | Manager, Cyber - Applied AI Architect EMEA  | London, UK | 0d | 13 | 6 | +7 | [Apply](https://jobs.ashbyhq.com/openai/3387b210-e788-4d36-b284-be9fa26b3080) | title match: 'applied ai'; title match: 'ai architect'; very recent (0d) |
 | 6 | Braze | AI Architect | London | 0d | 12 | 1 | +11 | [Apply](https://job-boards.greenhouse.io/braze/jobs/8365269) | title match: 'ai architect'; exclude kw: 'platform'; very recent (0d) |
-| 7 | Databricks | AI Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002) | title match: 'forward deployed'; very recent (0d) |
+| 7 | Databricks | AI Forward Deployed Engineer (AI FDE - All levels) | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002) | title match: 'forward deployed'; very recent (0d) |
 | 8 | Databricks | Forward Deployed Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) | title match: 'forward deployed'; very recent (0d) |
 | 9 | Databricks | Forward Deployed Engineering - Senior Architect | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8656202002) | title match: 'forward deployed'; very recent (0d) |
 | 10 | Databricks | Forward Deployed Software Engineering Manager | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002) | title match: 'forward deployed'; very recent (0d) |

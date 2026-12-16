@@ -1,7 +1,7 @@
 # Job Brief
 
-**Run:** `fed94f602f36` | 2026-12-16T04:13:09Z
-**Companies:** 133 | **Jobs:** 12824 | **New:** 11416 | **New UK:** 809 | **Unknown ATS:** 18
+**Run:** `51f31c887da0` | 2026-12-16T19:22:23Z
+**Companies:** 133 | **Jobs:** 12803 | **New:** 11395 | **New UK:** 809 | **Unknown ATS:** 18
 **Freshness filter:** <= 7d | **Filtered out by age:** 12
 
 ## Apply Now
@@ -36,7 +36,7 @@
   Why: title match: 'ai architect'; exclude kw: 'platform' | boost: applied ai (+4); boost: ai solutions (+2); boost: growth (+1); boost: ... | very recent (0d)
   [Apply](https://job-boards.greenhouse.io/braze/jobs/8365269)
 
-- **Databricks — AI Forward Deployed Engineer** [APPLIED_AI_FDE]  Score: 10 (base 3, Δ+7) | 0d old
+- **Databricks — AI Forward Deployed Engineer (AI FDE - All levels)** [APPLIED_AI_FDE]  Score: 10 (base 3, Δ+7) | 0d old
   London, United Kingdom
   Why: title match: 'forward deployed' | boost: forward deployed (+4) | very recent (0d)
   [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002)
