@@ -58,6 +58,20 @@
   {
     "rank": 5,
     "tag": "APPLIED_AI_FDE",
+    "company": "OpenAI",
+    "title": "Manager, Cyber - Applied AI Architect EMEA ",
+    "location": "London, UK",
+    "url": "https://jobs.ashbyhq.com/openai/3387b210-e788-4d36-b284-be9fa26b3080",
+    "final_score": 13,
+    "base_score": 6,
+    "intent_delta": 4,
+    "match_reason": "+3 title match: 'applied ai'; +3 title match: 'ai architect'",
+    "intent_reasons": "boost: applied ai (+4)",
+    "posted_at": "2026-12-15T21:38:21Z"
+  },
+  {
+    "rank": 6,
+    "tag": "APPLIED_AI_FDE",
     "company": "Braze",
     "title": "AI Architect",
     "location": "London",
@@ -71,7 +85,7 @@
     "posted_at": "2026-11-20T11:35:47Z"
   },
   {
-    "rank": 6,
+    "rank": 7,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
     "title": "AI Forward Deployed Engineer",
@@ -82,10 +96,10 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-04T04:21:30Z"
+    "posted_at": "2026-12-15T20:14:12Z"
   },
   {
-    "rank": 7,
+    "rank": 8,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
     "title": "Forward Deployed Engineer",
@@ -96,10 +110,10 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-14T10:58:57Z"
+    "posted_at": "2026-12-15T20:26:08Z"
   },
   {
-    "rank": 8,
+    "rank": 9,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
     "title": "Forward Deployed Engineering - Senior Architect",
@@ -110,10 +124,10 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-04T04:21:30Z"
+    "posted_at": "2026-12-15T19:24:10Z"
   },
   {
-    "rank": 9,
+    "rank": 10,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
     "title": "Forward Deployed Software Engineering Manager",
@@ -124,10 +138,10 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-04T04:21:30Z"
+    "posted_at": "2026-12-15T20:08:06Z"
   },
   {
-    "rank": 10,
+    "rank": 11,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
     "title": "Senior Engagement Manager, Forward Deployed Engineering",
@@ -138,10 +152,10 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-04T04:21:30Z"
+    "posted_at": "2026-12-15T20:00:39Z"
   },
   {
-    "rank": 11,
+    "rank": 12,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
     "title": "Senior Forward Deployed Engineer",
@@ -152,13 +166,13 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-04T04:21:30Z"
+    "posted_at": "2026-12-15T20:14:19Z"
   },
   {
-    "rank": 12,
+    "rank": 13,
     "tag": "APPLIED_AI_FDE",
     "company": "Databricks",
-    "title": "Senior Manager, AI Forward Deployed Engineering - London",
+    "title": "Senior Manager, AI Forward Deployed Engineering (AI FDE) - London",
     "location": "London, United Kingdom",
     "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002",
     "final_score": 10,
@@ -166,10 +180,24 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-04T04:21:30Z"
+    "posted_at": "2026-12-15T19:36:44Z"
   },
   {
-    "rank": 13,
+    "rank": 14,
+    "tag": "APPLIED_AI_FDE",
+    "company": "Databricks",
+    "title": "Senior Technical Program Manager, Forward Deployed Engineering",
+    "location": "London, United Kingdom",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8982643002",
+    "final_score": 10,
+    "base_score": 3,
+    "intent_delta": 4,
+    "match_reason": "+3 title match: 'forward deployed'",
+    "intent_reasons": "boost: forward deployed (+4)",
+    "posted_at": "2026-12-15T20:33:25Z"
+  },
+  {
+    "rank": 15,
     "tag": "PRODUCT_GROWTH_DATA",
     "company": "GitLab",
     "title": "Data Scientist, Enterprise Analytics",
@@ -184,7 +212,7 @@
     "posted_at": "2026-12-01T12:18:57Z"
   },
   {
-    "rank": 14,
+    "rank": 16,
     "tag": "APPLIED_AI_FDE",
     "company": "Notion",
     "title": "Manager, Forward Deployed Engineer",
@@ -198,7 +226,7 @@
     "posted_at": "2026-09-09T16:23:19Z"
   },
   {
-    "rank": 15,
+    "rank": 17,
     "tag": "APPLIED_AI_FDE",
     "company": "Notion",
     "title": "Forward Deployed Architect",
@@ -212,7 +240,7 @@
     "posted_at": "2026-11-13T17:01:40Z"
   },
   {
-    "rank": 16,
+    "rank": 18,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Applied AI Engineering Manager, Startups | Greenfield",
@@ -226,7 +254,7 @@
     "posted_at": "2026-11-10T09:00:55Z"
   },
   {
-    "rank": 17,
+    "rank": 19,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Manager, Forward Deployed Engineering - London",
@@ -240,7 +268,7 @@
     "posted_at": "2026-11-19T17:01:13Z"
   },
   {
-    "rank": 18,
+    "rank": 20,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Applied AI Engineer, Digital Natives",
@@ -254,7 +282,7 @@
     "posted_at": "2026-11-03T09:51:48Z"
   },
   {
-    "rank": 19,
+    "rank": 21,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Forward Deployed Engineer - London (Spanish-speaking)",
@@ -268,7 +296,7 @@
     "posted_at": "2026-09-08T21:16:39Z"
   },
   {
-    "rank": 20,
+    "rank": 22,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Applied AI Delivery Lead - London",
@@ -282,7 +310,7 @@
     "posted_at": "2026-10-30T14:00:43Z"
   },
   {
-    "rank": 21,
+    "rank": 23,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Applied AI Engineering Manager, Startups | Core",
@@ -296,7 +324,7 @@
     "posted_at": "2026-11-10T09:01:00Z"
   },
   {
-    "rank": 22,
+    "rank": 24,
     "tag": "APPLIED_AI_FDE",
     "company": "OpenAI",
     "title": "Forward Deployed Engineer (FDE), Cyber - London",
@@ -310,7 +338,7 @@
     "posted_at": "2026-11-20T02:51:24Z"
   },
   {
-    "rank": 23,
+    "rank": 25,
     "tag": "APPLIED_AI_FDE",
     "company": "Palantir",
     "title": "Forward Deployed AI Engineer",
@@ -322,33 +350,5 @@
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
     "posted_at": "2024-05-09T14:33:01Z"
-  },
-  {
-    "rank": 24,
-    "tag": "APPLIED_AI_FDE",
-    "company": "Palantir",
-    "title": "Forward Deployed Reliability Engineer",
-    "location": "London, United Kingdom",
-    "url": "https://jobs.lever.co/palantir/5a99fe16-1bda-4313-ace2-a11ea6e58f0c",
-    "final_score": 10,
-    "base_score": 3,
-    "intent_delta": 4,
-    "match_reason": "+3 title match: 'forward deployed'",
-    "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-04-22T19:15:03Z"
-  },
-  {
-    "rank": 25,
-    "tag": "APPLIED_AI_FDE",
-    "company": "Palantir",
-    "title": "Forward Deployed Software Engineer",
-    "location": "London, United Kingdom",
-    "url": "https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850",
-    "final_score": 10,
-    "base_score": 3,
-    "intent_delta": 4,
-    "match_reason": "+3 title match: 'forward deployed'",
-    "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2009-12-05T00:00:00Z"
   }
 ]
