@@ -1,7 +1,7 @@
 # Shortlist
 
-**Run ID:** `6337570c292c`
-**Generated:** 2026-12-18T15:40:28Z
+**Run ID:** `f17e76113af7`
+**Generated:** 2026-12-19T14:55:08Z
 **Top N:** 25
 **UK only:** True
 **Excluded seniority:** intern, graduate, apprentice, junior
@@ -36,7 +36,7 @@
 | 22 | OpenAI | Applied AI Delivery Lead - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85) | title match: 'applied ai'; very recent (0d) |
 | 23 | OpenAI | Applied AI Engineering Manager, Startups | Core | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/ceca6916-b8d8-42cc-a32a-c27e06744b31) | title match: 'applied ai'; very recent (0d) |
 | 24 | OpenAI | Forward Deployed Engineer (FDE), Cyber - London | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4) | title match: 'forward deployed'; very recent (0d) |
-| 25 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 0d | 10 | 3 | +7 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed'; very recent (0d) |
+| 25 | OpenAI | Applied AI Engineer, Plugins | London, UK | 0d | 10 | 3 | +7 | [Apply](https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb) | title match: 'applied ai'; very recent (0d) |
 
 ### PRODUCT_GROWTH_DATA (1)
 
