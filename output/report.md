@@ -1,16 +1,16 @@
 # Job Aggregation Report
 
-**Run ID:** `f17e76113af7`
-**Timestamp:** 2026-12-19T14:55:08Z
+**Run ID:** `9dba61107660`
+**Timestamp:** 2026-12-20T15:09:25Z
 **Companies processed:** 133
-**Total jobs found:** 12679
-**New jobs this run:** 11310
+**Total jobs found:** 12670
+**New jobs this run:** 11302
 
 ---
 
 ## New UK Jobs
 
-Found **801** new UK posting(s) since last run.
+Found **800** new UK posting(s) since last run.
 
 | # | Company | Title | Location | Link |
 |---|---------|-------|----------|------|
@@ -126,16 +126,16 @@ Found **801** new UK posting(s) since last run.
 | 110 | BoschGroup | Фахівець відділу персоналу | с-ще Краковець Яворівський район, Львівська область, Ukraine | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164269117) |
 | 111 | Braze | AI Architect | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8365269) |
 | 112 | Braze | Account Executive - Open Application | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8131983) |
-| 113 | Braze | Account Executive, Emerging Enterprise | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8170786) |
-| 114 | Braze | Account Executive, Emerging Enterprise | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8469637) |
+| 113 | Braze | Account Executive, Emerging Enterprise | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8469637) |
+| 114 | Braze | Account Executive, Emerging Enterprise | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8170786) |
 | 115 | Braze | Account Executive, Enterprise | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8186090) |
 | 116 | Braze | Account Executive, Strategic Enterprise | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8442870) |
 | 117 | Braze | Account Manager, Enterprise - Open Application | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8438237) |
 | 118 | Braze | Associate Support Representative | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8484810) |
 | 119 | Braze | Atlassian Administrator II | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8302809) |
 | 120 | Braze | Business Development Representative - Open Application | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8431448) |
-| 121 | Braze | Email Deliverability Consultant | Remote - UK | [Apply](https://job-boards.greenhouse.io/braze/jobs/8416593) |
-| 122 | Braze | Email Deliverability Consultant | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8416600) |
+| 121 | Braze | Email Deliverability Consultant | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8416600) |
+| 122 | Braze | Email Deliverability Consultant | Remote - UK | [Apply](https://job-boards.greenhouse.io/braze/jobs/8416593) |
 | 123 | Braze | Enterprise Account Executive | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8303847) |
 | 124 | Braze | GTM Enablement Manager | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8418912) |
 | 125 | Braze | Lead Services Consultant | London | [Apply](https://job-boards.greenhouse.io/braze/jobs/8366772) |
@@ -192,9 +192,9 @@ Found **801** new UK posting(s) since last run.
 | 176 | Databricks |  Lakebase Sales Specialist (Enterprise UKI)  | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8569535002) |
 | 177 | Databricks | AI Forward Deployed Engineer (AI FDE - All levels) | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002) |
 | 178 | Databricks | Delivery Solutions Architect  | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8742059002) |
-| 179 | Databricks | Deployment Strategist | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002) |
+| 179 | Databricks | Deployment Strategist | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002) |
 | 180 | Databricks | Deployment Strategist | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002) |
-| 181 | Databricks | Deployment Strategist | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002) |
+| 181 | Databricks | Deployment Strategist | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002) |
 | 182 | Databricks | Director, Field Engineering | United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7879725002) |
 | 183 | Databricks | Enterprise Account Executive -  Consumer and Distribution  | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8899915002) |
 | 184 | Databricks | Enterprise Sales Director, Retail | London, United Kingdom | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8902290002) |
@@ -349,8 +349,8 @@ Found **801** new UK posting(s) since last run.
 | 333 | GoCardless | Account Executive, Emerging, UK&I | Leeds, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8441843) |
 | 334 | GoCardless | Customer Success Manager - Scale | Leeds, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8437951) |
 | 335 | GoCardless | Customer Success Manager - Strategic | Leeds, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8456597) |
-| 336 | GoCardless | Data Protection Officer (12 month FTC) | London, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8473336) |
-| 337 | GoCardless | Data Protection Officer (12 month FTC) | Leeds, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8385979) |
+| 336 | GoCardless | Data Protection Officer (12 month FTC) | Leeds, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8385979) |
+| 337 | GoCardless | Data Protection Officer (12 month FTC) | London, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8473336) |
 | 338 | GoCardless | Legal Counsel - 12 month FTC | London, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8258602) |
 | 339 | GoCardless | Partner Solution Engineer III | Leeds, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/8333586) |
 | 340 | GoCardless | Senior Site Reliability Engineer (Database Focus) | London, UK | [Apply](https://job-boards.greenhouse.io/gocardless/jobs/7996584) |
@@ -392,8 +392,8 @@ Found **801** new UK posting(s) since last run.
 | 376 | MongoDB | Inside Account Executive | London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8393203) |
 | 377 | MongoDB | Regional Director, Enterprise, Growth | London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8279464) |
 | 378 | MongoDB | Senior Consulting Engineer | Great Britain; London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8181144) |
-| 379 | MongoDB | Senior Solutions Architect | London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8419310) |
-| 380 | MongoDB | Senior Solutions Architect | London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8345848) |
+| 379 | MongoDB | Senior Solutions Architect | London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8345848) |
+| 380 | MongoDB | Senior Solutions Architect | London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8419310) |
 | 381 | MongoDB | Senior Solutions Architect - (Real-Time Analytics Specialist) | Great Britain; London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8438421) |
 | 382 | MongoDB | Senior Solutions Architect - Application Modernisation | Cork, Ireland; Dublin; London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8401912) |
 | 383 | MongoDB | Startup and Venture Marketing Lead (EMEA) | Dublin, Ireland; Great Britain; Ireland; London | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8367108) |
@@ -624,197 +624,196 @@ Found **801** new UK posting(s) since last run.
 | 608 | Tide | Senior Paid Social Manager | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8045851003) |
 | 609 | Tide | Senior Staff Product Designer | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8201236003) |
 | 610 | Tide | Senior Staff Software Engineer, Agentic Platform | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8229886003) |
-| 611 | Tide | Senior Treasury Analyst  | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8218337003) |
-| 612 | Tide | Staff Product Security Engineer | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8032941003) |
-| 613 | Tide | Staff Software Engineer, AI Foundations | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8229893003) |
-| 614 | Tide | Treasury Manager - Liquidity, Forecasting and Risk | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8216959003) |
-| 615 | Tide | User Researcher | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8229636003) |
-| 616 | Tide | VP Engineering, Ongoing Monitoring | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/7993879003) |
-| 617 | Trainline | Data Analyst | London | [Apply](https://jobs.ashbyhq.com/trainline/39083534-885a-429a-b051-c685b27047ab) |
-| 618 | Trainline | Data Scientist | London | [Apply](https://jobs.ashbyhq.com/trainline/ce591ff8-7272-4e1a-8a61-1769e0342249) |
-| 619 | Trainline | Director of Design | London | [Apply](https://jobs.ashbyhq.com/trainline/a80dacaa-6691-4811-a5fc-3d1accfba051) |
-| 620 | Trainline | Employee Relations Specialist  | London | [Apply](https://jobs.ashbyhq.com/trainline/4e026147-374f-4026-8822-6fcf2e89cfbe) |
-| 621 | Trainline | Engineer - .NET Backend (London) | London | [Apply](https://jobs.ashbyhq.com/trainline/26bf3d2e-0ed4-4999-bdd1-555ead49f9f5) |
-| 622 | Trainline | Engineer - .NET Backend (London) | London | [Apply](https://jobs.ashbyhq.com/trainline/8cd86ce9-f9d7-4247-947a-a7c42bcc9b8b) |
-| 623 | Trainline | Engineer - .NET Backend (London) | London | [Apply](https://jobs.ashbyhq.com/trainline/caa3dcda-39ef-4b38-9a37-412790708c3e) |
-| 624 | Trainline | General Manager, Trainline Media | London | [Apply](https://jobs.ashbyhq.com/trainline/21214454-8dc0-4c39-b318-82d7b28c2b3e) |
-| 625 | Trainline | Head of Brand Media | London | [Apply](https://jobs.ashbyhq.com/trainline/bec4a1fe-59a9-4e19-9a80-1256a1b344f2) |
-| 626 | Trainline | Head of Customer Insights | London | [Apply](https://jobs.ashbyhq.com/trainline/068e2b77-4f1e-4385-926c-e97103c1b42a) |
-| 627 | Trainline | Head of Technical Operations | London | [Apply](https://jobs.ashbyhq.com/trainline/d45d9a9b-945e-4452-814d-734a89dee2ec) |
-| 628 | Trainline | Head of UK Government Relations and Public Policy | London | [Apply](https://jobs.ashbyhq.com/trainline/88795ec4-03b0-4ffb-9ce3-39d9aaf2fcb0) |
-| 629 | Trainline | Machine Learning Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/7c9c4568-4b40-4f55-b4f4-d186d9053203) |
-| 630 | Trainline | Midweight Brand Designer | London | [Apply](https://jobs.ashbyhq.com/trainline/d0ce748d-1e20-4b2a-941c-4490dcb2dec0) |
-| 631 | Trainline | People Operations Advisor | London | [Apply](https://jobs.ashbyhq.com/trainline/bc0d648d-1792-4d20-9831-693373907710) |
-| 632 | Trainline | People Technology Manager - 12 Month Fixed Term Contract | London | [Apply](https://jobs.ashbyhq.com/trainline/75d06636-a5c4-4404-8574-e873c95bd638) |
-| 633 | Trainline | Product Manager | London | [Apply](https://jobs.ashbyhq.com/trainline/eaac0c3e-9c94-4c7e-8b30-b84389255127) |
-| 634 | Trainline | Senior Advertising Sales Manager, Trainline Media | London | [Apply](https://jobs.ashbyhq.com/trainline/bef6bea0-e1de-4baa-a855-8d5a333771fe) |
-| 635 | Trainline | Senior Backend Engineer - .Net | London | [Apply](https://jobs.ashbyhq.com/trainline/f55a4b9e-9a02-4da7-9095-7c2e159aacd6) |
-| 636 | Trainline | Senior Cloud Security Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/4041d081-c552-4f5c-a59f-178950ae27f0) |
-| 637 | Trainline | Senior Commercial Finance Analyst | London | [Apply](https://jobs.ashbyhq.com/trainline/8d35a5ba-f72b-47f3-a5e4-77d403be2f16) |
-| 638 | Trainline | Senior Commercial Finance Manager - Monetisation | London | [Apply](https://jobs.ashbyhq.com/trainline/3e70b66d-1d9b-470b-9fc9-785cc824228a) |
-| 639 | Trainline | Senior Data Scientist | London | [Apply](https://jobs.ashbyhq.com/trainline/f1181e4f-8df4-41f6-a1d6-2ca1fd620ab7) |
-| 640 | Trainline | Senior MLOps Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/887ed309-575c-4dc1-ad7c-a4453aeadd51) |
-| 641 | Trainline | Senior PPC Executive | London | [Apply](https://jobs.ashbyhq.com/trainline/82e6d23a-9c7c-441d-b193-e7caf7157802) |
-| 642 | Trainline | Senior Platform Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/6e8ba16f-7cc4-41e7-9c63-0115509e07ae) |
-| 643 | Trainline | Senior Product Designer - AI Design Systems - 12 Month FTC | London | [Apply](https://jobs.ashbyhq.com/trainline/898e64aa-3f10-40ab-82a1-4823fa784c37) |
-| 644 | Trainline | Senior Product Security Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/efd536cb-c784-453e-af57-1577b4e9150f) |
-| 645 | Trainline | Treasury Analyst | London | [Apply](https://jobs.ashbyhq.com/trainline/747ddf88-4e13-40f2-9bd9-03777474315e) |
-| 646 | Trainline | VAT Manager | London | [Apply](https://jobs.ashbyhq.com/trainline/8e3256b1-63b0-447c-b794-ba27d26e33f5) |
-| 647 | Twilio | New Business Account Executive | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8385420) |
-| 648 | Twilio | Presales Engineer | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8064090) |
-| 649 | Twilio | Presales Engineer (French speaker) | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8437959) |
-| 650 | Twilio | Senior Strategic Account Executive (Central EMEA) | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405811) |
-| 651 | Twilio | Strategic Account Executive | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8494639) |
-| 652 | Twilio | Strategic Account Executive 3 (Central EMEA) | Remote - UK, Spain, Ireland | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405815) |
-| 653 | Typeform | AI Product Operations Lead | Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; Spain (Remote) ; United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8184931) |
-| 654 | Typeform | Senior Account Executive  | United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8208256) |
-| 655 | Typeform | Senior IT Engineer | Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8330526) |
-| 656 | Typeform | Senior Paid Marketing Strategist | Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; Spain (Remote) ; United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8134637) |
-| 657 | Vanta | Account Executive, Early Stage - UK&I | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
-| 658 | Vanta | Business Development Representative, DACH | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd) |
-| 659 | Vanta | Customer Success Manager, Upmarket - EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/00e1dec2-f1a9-40ca-88d2-ff175a63b54d) |
-| 660 | Vanta | GRC Pre-Sales Consultant / Solutions Engineer – EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/d38e7474-2b44-415c-824a-3debb757c9af) |
-| 661 | Vanta | Head of Enterprise Sales, EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/99412127-8d8d-4d25-9393-73e4c17deef4) |
-| 662 | Vanta | Manager, Sales - EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/541b3b0c-1c83-4a93-9f9a-b1e8c0ab9fe2) |
-| 663 | Vanta | Senior Revenue Enablement Manager, EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/b6122b6f-1f9f-45d0-8665-b1a7e89637ef) |
-| 664 | Vanta | Solutions Engineer (Upmarket, Pre-Sales) - EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/a2371f65-5777-47b7-9f4e-bcb260ce70a4) |
-| 665 | Vanta | Sr Enterprise Account Executive - UK&I | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/362c9919-80c9-4c54-8f38-205b48000840) |
-| 666 | Vanta | Sr Enterprise Account Executive, Upmarket [French] | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/f4be1821-a392-47e3-8bfa-385712892f9c) |
-| 667 | Wise | AI Implementation Manager [KYC & KYB] | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167227649) |
-| 668 | Wise | Analytics Manager - CRM | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165780224) |
-| 669 | Wise | Balance Sheet & Product Financials Controller | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164055130) |
-| 670 | Wise | Business Development Manager - Payouts | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166451419) |
-| 671 | Wise | Copywriter - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167629660) |
-| 672 | Wise | Data Science Lead – KYC/Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166013224) |
-| 673 | Wise | Design Director - Global KYC & Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167443599) |
-| 674 | Wise | Director of Analytics - Customer Support | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157426399) |
-| 675 | Wise | Director of Risk Analytics | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163844549) |
-| 676 | Wise | Engineering Lead - API Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167035959) |
-| 677 | Wise | Engineering Lead - API Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161376410) |
-| 678 | Wise | Engineering Lead - Account Details Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000138053765) |
-| 679 | Wise | Engineering Lead - Send for Partners | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167033607) |
-| 680 | Wise | Engineering Lead - Send for Partners  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161376499) |
-| 681 | Wise | Engineering Lead - Wise for Enterprise | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167035090) |
-| 682 | Wise | Engineering Manager  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161376260) |
-| 683 | Wise | Enterprise Pricing Manager (EMEA) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166938609) |
-| 684 | Wise | Europe Risk And Controls Senior Software Engineer II | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155375749) |
-| 685 | Wise | Finance Senior Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166306689) |
-| 686 | Wise | Global Head of Partnerships - B2B | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167408699) |
-| 687 | Wise | Group Compliance Lead - Regional Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000151378909) |
-| 688 | Wise | Group Controlling Director | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163872659) |
-| 689 | Wise | Head of BAAM Governance | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156562350) |
-| 690 | Wise | Head of Sanctions Service Delivery | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000154376309) |
-| 691 | Wise | Internal Audit Manager - Technology | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164981301) |
-| 692 | Wise | Internal Audit Senior Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000150706819) |
-| 693 | Wise | Internal Audit Senior Specialist | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161083010) |
-| 694 | Wise | Lead Analyst - Payment Operations Risk | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000137860044) |
-| 695 | Wise | Lead Data Analyst - FinCrime Operations | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166089) |
-| 696 | Wise | Lead Data Analyst - Total Service (Operations) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029184) |
-| 697 | Wise | Lead Data Analyst, Customer Support | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159663780) |
-| 698 | Wise | Lead Data Scientist - Agentic AI / AML  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159590339) |
-| 699 | Wise | Lead Data Scientist - ML Research Lab | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166291229) |
-| 700 | Wise | Lead Product Analyst | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167641799) |
-| 701 | Wise | Lead Product Analyst - FinCrime | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155548425) |
-| 702 | Wise | Operational & Governance Tax Senior Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164503359) |
-| 703 | Wise | Paid Search Manager (B2B) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160898494) |
-| 704 | Wise | Platform Engineer - Compute  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156559959) |
-| 705 | Wise | Principal Product Manager - Agentic Support Automation | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165235651) |
-| 706 | Wise | Principal Product Manager - Graph Risk Intelligence | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159671616) |
-| 707 | Wise | Principal Product Manager - Risk Assessment Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000143048065) |
-| 708 | Wise | Principal Product Manager - Treasury | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000149314974) |
-| 709 | Wise | Product Compliance & Risk Lead - KYC | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164748432) |
-| 710 | Wise | Product Compliance Lead - Remediation | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167878905) |
-| 711 | Wise | Product Compliance Senior Manager - Global Safeguarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167704050) |
-| 712 | Wise | Product Compliance and Risk Manager - Account Integrity | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167900114) |
-| 713 | Wise | Product Compliance and Risk Manager - Send Scam Prevention | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167900889) |
-| 714 | Wise | Product Director, Receive | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162479779) |
-| 715 | Wise | Product Lead - Money Laundering Prevention | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163241389) |
-| 716 | Wise | Product Lead, Wise for Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164040481) |
-| 717 | Wise | Revenue Operations Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162537627) |
-| 718 | Wise | Revenue Operations Manager - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164527259) |
-| 719 | Wise | Senior Analyst - Organic Acquisition | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166220069) |
-| 720 | Wise | Senior Analytics Manager - AML Prevent | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167703897) |
-| 721 | Wise | Senior Analytics Manager - WISE Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161181159) |
-| 722 | Wise | Senior Backend Engineer - Personal and Business Pricing | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160151269) |
-| 723 | Wise | Senior Backend Engineer - Risk Domain | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158104619) |
-| 724 | Wise | Senior Brand Designer (Web) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166986671) |
-| 725 | Wise | Senior Business Development Manager, Nordics | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167002358) |
-| 726 | Wise | Senior Company Secretarial Assistant - Risk governance | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164823339) |
-| 727 | Wise | Senior Creative Planner | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165089010) |
-| 728 | Wise | Senior Data Analyst - CRM Analytics | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166219150) |
-| 729 | Wise | Senior Data Analyst - Growth | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166785) |
-| 730 | Wise | Senior Data Analyst - Operations | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029584) |
-| 731 | Wise | Senior Digital Analyst (Data Activation) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156834059) |
-| 732 | Wise | Senior II/Lead Software Engineer - Global KYC and Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158567420) |
-| 733 | Wise | Senior Implementation Manager, Pricing | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000149587979) |
-| 734 | Wise | Senior Java Software Engineer II - Continuous Delivery (CD) | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158575329) |
-| 735 | Wise | Senior Legal Counsel (Corporate) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159624469) |
-| 736 | Wise | Senior Presales Consultant | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159910079) |
-| 737 | Wise | Senior Procurement Lead - People & Workplace | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164067292) |
-| 738 | Wise | Senior Product Analytics Manager - Online Platforms | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155188539) |
-| 739 | Wise | Senior Product Compliance & Risk Manager UK (Tax and Investments) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166939299) |
-| 740 | Wise | Senior Product Compliance Manager - AI | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163557562) |
-| 741 | Wise | Senior Product Compliance Manager - FinCrime Risk Assessment  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167214277) |
-| 742 | Wise | Senior Product Data Analyst - WISE Platform - Send for Partners | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165987350) |
-| 743 | Wise | Senior Product Designer - Verification | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165005539) |
-| 744 | Wise | Senior Product Engineer II | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155715740) |
-| 745 | Wise | Senior Product Manager - AML Investigator Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166200864) |
-| 746 | Wise | Senior Product Manager - API Experience & Security - WISE Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161110019) |
-| 747 | Wise | Senior Product Manager, Wise Platform Fincrime | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164279159) |
-| 748 | Wise | Senior Salesforce Administrator | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161092589) |
-| 749 | Wise | Senior Security Engineer | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161757701) |
-| 750 | Wise | Senior Software Developer - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166482919) |
-| 751 | Wise | Senior Software Developer II - Consumer Onboarding  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000150224809) |
-| 752 | Wise | Senior Software Developer II - Wise for Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157081419) |
-| 753 | Wise | Senior Software Developer for Cash Management Team  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157078812) |
-| 754 | Wise | Senior Software Engineer - AML - Java | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156558804) |
-| 755 | Wise | Senior Software Engineer - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167036220) |
-| 756 | Wise | Senior Software Engineer I -  Finance Data Assurance  | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166456209) |
-| 757 | Wise | Senior Software Engineer I - Account Integrity  | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158101614) |
-| 758 | Wise | Senior Software Engineer I - KYC & Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166209769) |
-| 759 | Wise | Senior Software Engineer I - Product Eligibility | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166008109) |
-| 760 | Wise | Senior Software Engineer I - Wise for Enterprise - Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157078266) |
-| 761 | Wise | Senior Software Engineer II - Account Integrity | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162049114) |
-| 762 | Wise | Senior Software Engineer II - Cash Management | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167035482) |
-| 763 | Wise | Senior Software Engineer II - Risk Control & Governance | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167534824) |
-| 764 | Wise | Senior Software Engineer II - Wise for Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167033986) |
-| 765 | Wise | Senior Technical Product Manager - API Experience & Security | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161181469) |
-| 766 | Wise | Senior iOS Engineer II - Account Mobile | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164186399) |
-| 767 | Wise | Senior/Principal Implementation Manager - Servicing (Fincrime) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158075535) |
-| 768 | Wise | Staff Content Designer, Fincrime - AUP | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165006579) |
-| 769 | Wise | Staff Product Designer – Tooling Platform  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163216250) |
-| 770 | Wise | Staff Software Engineer  - Consumer Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162609829) |
-| 771 | Wise | WFM Operations Partner Senior Lead | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000149038409) |
-| 772 | Yext | Customer Education Specialist (German/English) | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8463306) |
-| 773 | Yext | Platform Consultant (Bilingual - English/German) | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8413771) |
-| 774 | Yext | RVP, Enterprise Sales | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8261307) |
-| 775 | Yext | Sales Coordinator | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8138243) |
-| 776 | Zopa | Customer Care Specialist | London | [Apply](https://jobs.lever.co/zopa/88a1a923-31c6-4d68-a69a-5cb9d5468bd5) |
-| 777 | Zopa | Customer Service Specialist | Manchester | [Apply](https://jobs.lever.co/zopa/97bf47d7-27a4-442a-a145-d45464b964eb) |
-| 778 | Zopa | Delivery Manager | London | [Apply](https://jobs.lever.co/zopa/f9d9e8f2-00b7-4aba-8008-0ad51a6529e8) |
-| 779 | Zopa | Director of Engineering | London | [Apply](https://jobs.lever.co/zopa/f43d5c6a-7306-4a83-b72f-81cf7d1f68eb) |
-| 780 | Zopa | Engineering Manager - Manchester | Manchester | [Apply](https://jobs.lever.co/zopa/d3a3061f-d36f-4bd6-88b0-f049094f4f8d) |
-| 781 | Zopa | Financial Crime Specialist - Transaction Monitoring | Manchester | [Apply](https://jobs.lever.co/zopa/5a109e8b-fa8d-42ff-b68e-99b09c43aba6) |
-| 782 | Zopa | Financial Crime Specialist - Transaction Monitoring | London | [Apply](https://jobs.lever.co/zopa/8b7e0769-893f-4abb-9120-bd7bf449000d) |
-| 783 | Zopa | Financial Reporting Manager | London | [Apply](https://jobs.lever.co/zopa/024a0b9e-fcfa-494a-b969-b49d07222495) |
-| 784 | Zopa | Head of 1st Line Financial Crime Risk | London | [Apply](https://jobs.lever.co/zopa/fe7e5bd5-21e7-4006-8d5f-f5187875144d) |
-| 785 | Zopa | Head of Fraud Operations | London | [Apply](https://jobs.lever.co/zopa/4c6d6363-6243-45bc-b18a-3f4666e98c1c) |
-| 786 | Zopa | Head of Product Security | London | [Apply](https://jobs.lever.co/zopa/e6dce041-cb95-40b0-9331-6ccaeb2dd93d) |
-| 787 | Zopa | Lead Android Engineer | London | [Apply](https://jobs.lever.co/zopa/e957637c-dd90-4996-b337-aa1cf2d6fcb8) |
-| 788 | Zopa | Lead Product Designer - AI | London | [Apply](https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f) |
-| 789 | Zopa | Lead iOS Engineer | London | [Apply](https://jobs.lever.co/zopa/db63d6d3-fe04-411d-ab70-ad18336a0be8) |
-| 790 | Zopa | People Operations Manager | London | [Apply](https://jobs.lever.co/zopa/23aff048-befa-4a8b-b440-eab9ef68483c) |
-| 791 | Zopa | Process Automation & AI Lead | London | [Apply](https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1) |
-| 792 | Zopa | Regional Account Manager Auto (North West) | London | [Apply](https://jobs.lever.co/zopa/bf869670-698d-4779-9ffb-896f2e9a6311) |
-| 793 | Zopa | Senior Android Engineer | London | [Apply](https://jobs.lever.co/zopa/0c5025d8-983f-4200-9050-57d4d29b7592) |
-| 794 | Zopa | Senior Credit Strategy Analyst | London | [Apply](https://jobs.lever.co/zopa/f27694a9-9aed-43a5-8aa5-d0effa612d33) |
-| 795 | Zopa | Senior Data Analyst (Fraud & Financial Crime) | London | [Apply](https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0) |
-| 796 | Zopa | Senior Platform Engineer - Cloud Infrastructure | London | [Apply](https://jobs.lever.co/zopa/33ed6dc4-4578-4737-8409-d843e7847aad) |
-| 797 | Zopa | Senior Platform Engineer - DevX | London | [Apply](https://jobs.lever.co/zopa/fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa) |
-| 798 | Zopa | Senior Product Manager, Payments | London | [Apply](https://jobs.lever.co/zopa/9e307b89-f9a3-46a4-a9d3-f61c6d39ac9e) |
-| 799 | Zopa | Senior WFM Manager | London | [Apply](https://jobs.lever.co/zopa/0aaa6d04-d3d7-4b6a-9f62-e0a22b4a8ab7) |
-| 800 | Zopa | Senior iOS Engineer | London | [Apply](https://jobs.lever.co/zopa/2b2281d3-bd5b-474a-a932-33414180e2c2) |
-| 801 | Zopa | Staff Security Engineer | London | [Apply](https://jobs.lever.co/zopa/0c6a0beb-b7c2-4c66-9027-844dbc945594) |
+| 611 | Tide | Staff Product Security Engineer | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8032941003) |
+| 612 | Tide | Staff Software Engineer, AI Foundations | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8229893003) |
+| 613 | Tide | Treasury Manager - Liquidity, Forecasting and Risk | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8216959003) |
+| 614 | Tide | User Researcher | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/8229636003) |
+| 615 | Tide | VP Engineering, Ongoing Monitoring | United Kingdom | [Apply](https://job-boards.greenhouse.io/tide/jobs/7993879003) |
+| 616 | Trainline | Data Analyst | London | [Apply](https://jobs.ashbyhq.com/trainline/39083534-885a-429a-b051-c685b27047ab) |
+| 617 | Trainline | Data Scientist | London | [Apply](https://jobs.ashbyhq.com/trainline/ce591ff8-7272-4e1a-8a61-1769e0342249) |
+| 618 | Trainline | Director of Design | London | [Apply](https://jobs.ashbyhq.com/trainline/a80dacaa-6691-4811-a5fc-3d1accfba051) |
+| 619 | Trainline | Employee Relations Specialist  | London | [Apply](https://jobs.ashbyhq.com/trainline/4e026147-374f-4026-8822-6fcf2e89cfbe) |
+| 620 | Trainline | Engineer - .NET Backend (London) | London | [Apply](https://jobs.ashbyhq.com/trainline/26bf3d2e-0ed4-4999-bdd1-555ead49f9f5) |
+| 621 | Trainline | Engineer - .NET Backend (London) | London | [Apply](https://jobs.ashbyhq.com/trainline/8cd86ce9-f9d7-4247-947a-a7c42bcc9b8b) |
+| 622 | Trainline | Engineer - .NET Backend (London) | London | [Apply](https://jobs.ashbyhq.com/trainline/caa3dcda-39ef-4b38-9a37-412790708c3e) |
+| 623 | Trainline | General Manager, Trainline Media | London | [Apply](https://jobs.ashbyhq.com/trainline/21214454-8dc0-4c39-b318-82d7b28c2b3e) |
+| 624 | Trainline | Head of Brand Media | London | [Apply](https://jobs.ashbyhq.com/trainline/bec4a1fe-59a9-4e19-9a80-1256a1b344f2) |
+| 625 | Trainline | Head of Customer Insights | London | [Apply](https://jobs.ashbyhq.com/trainline/068e2b77-4f1e-4385-926c-e97103c1b42a) |
+| 626 | Trainline | Head of Technical Operations | London | [Apply](https://jobs.ashbyhq.com/trainline/d45d9a9b-945e-4452-814d-734a89dee2ec) |
+| 627 | Trainline | Head of UK Government Relations and Public Policy | London | [Apply](https://jobs.ashbyhq.com/trainline/88795ec4-03b0-4ffb-9ce3-39d9aaf2fcb0) |
+| 628 | Trainline | Machine Learning Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/7c9c4568-4b40-4f55-b4f4-d186d9053203) |
+| 629 | Trainline | Midweight Brand Designer | London | [Apply](https://jobs.ashbyhq.com/trainline/d0ce748d-1e20-4b2a-941c-4490dcb2dec0) |
+| 630 | Trainline | People Operations Advisor | London | [Apply](https://jobs.ashbyhq.com/trainline/bc0d648d-1792-4d20-9831-693373907710) |
+| 631 | Trainline | People Technology Manager - 12 Month Fixed Term Contract | London | [Apply](https://jobs.ashbyhq.com/trainline/75d06636-a5c4-4404-8574-e873c95bd638) |
+| 632 | Trainline | Product Manager | London | [Apply](https://jobs.ashbyhq.com/trainline/eaac0c3e-9c94-4c7e-8b30-b84389255127) |
+| 633 | Trainline | Senior Advertising Sales Manager, Trainline Media | London | [Apply](https://jobs.ashbyhq.com/trainline/bef6bea0-e1de-4baa-a855-8d5a333771fe) |
+| 634 | Trainline | Senior Backend Engineer - .Net | London | [Apply](https://jobs.ashbyhq.com/trainline/f55a4b9e-9a02-4da7-9095-7c2e159aacd6) |
+| 635 | Trainline | Senior Cloud Security Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/4041d081-c552-4f5c-a59f-178950ae27f0) |
+| 636 | Trainline | Senior Commercial Finance Analyst | London | [Apply](https://jobs.ashbyhq.com/trainline/8d35a5ba-f72b-47f3-a5e4-77d403be2f16) |
+| 637 | Trainline | Senior Commercial Finance Manager - Monetisation | London | [Apply](https://jobs.ashbyhq.com/trainline/3e70b66d-1d9b-470b-9fc9-785cc824228a) |
+| 638 | Trainline | Senior Data Scientist | London | [Apply](https://jobs.ashbyhq.com/trainline/f1181e4f-8df4-41f6-a1d6-2ca1fd620ab7) |
+| 639 | Trainline | Senior MLOps Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/887ed309-575c-4dc1-ad7c-a4453aeadd51) |
+| 640 | Trainline | Senior PPC Executive | London | [Apply](https://jobs.ashbyhq.com/trainline/82e6d23a-9c7c-441d-b193-e7caf7157802) |
+| 641 | Trainline | Senior Platform Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/6e8ba16f-7cc4-41e7-9c63-0115509e07ae) |
+| 642 | Trainline | Senior Product Designer - AI Design Systems - 12 Month FTC | London | [Apply](https://jobs.ashbyhq.com/trainline/898e64aa-3f10-40ab-82a1-4823fa784c37) |
+| 643 | Trainline | Senior Product Security Engineer | London | [Apply](https://jobs.ashbyhq.com/trainline/efd536cb-c784-453e-af57-1577b4e9150f) |
+| 644 | Trainline | Treasury Analyst | London | [Apply](https://jobs.ashbyhq.com/trainline/747ddf88-4e13-40f2-9bd9-03777474315e) |
+| 645 | Trainline | VAT Manager | London | [Apply](https://jobs.ashbyhq.com/trainline/8e3256b1-63b0-447c-b794-ba27d26e33f5) |
+| 646 | Twilio | New Business Account Executive | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8385420) |
+| 647 | Twilio | Presales Engineer | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8064090) |
+| 648 | Twilio | Presales Engineer (French speaker) | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8437959) |
+| 649 | Twilio | Senior Strategic Account Executive (Central EMEA) | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405811) |
+| 650 | Twilio | Strategic Account Executive | Remote - United Kingdom | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8494639) |
+| 651 | Twilio | Strategic Account Executive 3 (Central EMEA) | Remote - UK, Spain, Ireland | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8405815) |
+| 652 | Typeform | AI Product Operations Lead | Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; Spain (Remote) ; United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8184931) |
+| 653 | Typeform | Senior Account Executive  | United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8208256) |
+| 654 | Typeform | Senior IT Engineer | Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8330526) |
+| 655 | Typeform | Senior Paid Marketing Strategist | Germany (Remote) ; Ireland (Remote); Netherlands (Remote) ; Portugal (Remote) ; Spain (Remote) ; United Kingdom (Remote)  | [Apply](https://job-boards.greenhouse.io/typeform/jobs/8134637) |
+| 656 | Vanta | Account Executive, Early Stage - UK&I | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/1df5ae9f-4bd2-4f9c-a4e3-55c2970a6383) |
+| 657 | Vanta | Business Development Representative, DACH | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/7d5ac715-c4ba-45d5-a390-665a93f618cd) |
+| 658 | Vanta | Customer Success Manager, Upmarket - EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/00e1dec2-f1a9-40ca-88d2-ff175a63b54d) |
+| 659 | Vanta | GRC Pre-Sales Consultant / Solutions Engineer – EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/d38e7474-2b44-415c-824a-3debb757c9af) |
+| 660 | Vanta | Head of Enterprise Sales, EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/99412127-8d8d-4d25-9393-73e4c17deef4) |
+| 661 | Vanta | Manager, Sales - EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/541b3b0c-1c83-4a93-9f9a-b1e8c0ab9fe2) |
+| 662 | Vanta | Senior Revenue Enablement Manager, EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/b6122b6f-1f9f-45d0-8665-b1a7e89637ef) |
+| 663 | Vanta | Solutions Engineer (Upmarket, Pre-Sales) - EMEA | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/a2371f65-5777-47b7-9f4e-bcb260ce70a4) |
+| 664 | Vanta | Sr Enterprise Account Executive - UK&I | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/362c9919-80c9-4c54-8f38-205b48000840) |
+| 665 | Vanta | Sr Enterprise Account Executive, Upmarket [French] | London, UK | [Apply](https://jobs.ashbyhq.com/vanta/f4be1821-a392-47e3-8bfa-385712892f9c) |
+| 666 | Wise | AI Implementation Manager [KYC & KYB] | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167227649) |
+| 667 | Wise | Analytics Manager - CRM | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165780224) |
+| 668 | Wise | Balance Sheet & Product Financials Controller | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164055130) |
+| 669 | Wise | Business Development Manager - Payouts | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166451419) |
+| 670 | Wise | Copywriter - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167629660) |
+| 671 | Wise | Data Science Lead – KYC/Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166013224) |
+| 672 | Wise | Design Director - Global KYC & Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167443599) |
+| 673 | Wise | Director of Analytics - Customer Support | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157426399) |
+| 674 | Wise | Director of Risk Analytics | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163844549) |
+| 675 | Wise | Engineering Lead - API Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167035959) |
+| 676 | Wise | Engineering Lead - API Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161376410) |
+| 677 | Wise | Engineering Lead - Account Details Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000138053765) |
+| 678 | Wise | Engineering Lead - Send for Partners | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167033607) |
+| 679 | Wise | Engineering Lead - Send for Partners  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161376499) |
+| 680 | Wise | Engineering Lead - Wise for Enterprise | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167035090) |
+| 681 | Wise | Engineering Manager  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161376260) |
+| 682 | Wise | Enterprise Pricing Manager (EMEA) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166938609) |
+| 683 | Wise | Europe Risk And Controls Senior Software Engineer II | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155375749) |
+| 684 | Wise | Finance Senior Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166306689) |
+| 685 | Wise | Global Head of Partnerships - B2B | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167408699) |
+| 686 | Wise | Group Compliance Lead - Regional Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000151378909) |
+| 687 | Wise | Group Controlling Director | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163872659) |
+| 688 | Wise | Head of BAAM Governance | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156562350) |
+| 689 | Wise | Head of Sanctions Service Delivery | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000154376309) |
+| 690 | Wise | Internal Audit Manager - Technology | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164981301) |
+| 691 | Wise | Internal Audit Senior Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000150706819) |
+| 692 | Wise | Internal Audit Senior Specialist | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161083010) |
+| 693 | Wise | Lead Analyst - Payment Operations Risk | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000137860044) |
+| 694 | Wise | Lead Data Analyst - FinCrime Operations | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166089) |
+| 695 | Wise | Lead Data Analyst - Total Service (Operations) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029184) |
+| 696 | Wise | Lead Data Analyst, Customer Support | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159663780) |
+| 697 | Wise | Lead Data Scientist - Agentic AI / AML  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159590339) |
+| 698 | Wise | Lead Data Scientist - ML Research Lab | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166291229) |
+| 699 | Wise | Lead Product Analyst | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167641799) |
+| 700 | Wise | Lead Product Analyst - FinCrime | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155548425) |
+| 701 | Wise | Operational & Governance Tax Senior Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164503359) |
+| 702 | Wise | Paid Search Manager (B2B) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160898494) |
+| 703 | Wise | Platform Engineer - Compute  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156559959) |
+| 704 | Wise | Principal Product Manager - Agentic Support Automation | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165235651) |
+| 705 | Wise | Principal Product Manager - Graph Risk Intelligence | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159671616) |
+| 706 | Wise | Principal Product Manager - Risk Assessment Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000143048065) |
+| 707 | Wise | Principal Product Manager - Treasury | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000149314974) |
+| 708 | Wise | Product Compliance & Risk Lead - KYC | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164748432) |
+| 709 | Wise | Product Compliance Lead - Remediation | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167878905) |
+| 710 | Wise | Product Compliance Senior Manager - Global Safeguarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167704050) |
+| 711 | Wise | Product Compliance and Risk Manager - Account Integrity | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167900114) |
+| 712 | Wise | Product Compliance and Risk Manager - Send Scam Prevention | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167900889) |
+| 713 | Wise | Product Director, Receive | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162479779) |
+| 714 | Wise | Product Lead - Money Laundering Prevention | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163241389) |
+| 715 | Wise | Product Lead, Wise for Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164040481) |
+| 716 | Wise | Revenue Operations Manager | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162537627) |
+| 717 | Wise | Revenue Operations Manager - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164527259) |
+| 718 | Wise | Senior Analyst - Organic Acquisition | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166220069) |
+| 719 | Wise | Senior Analytics Manager - AML Prevent | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167703897) |
+| 720 | Wise | Senior Analytics Manager - WISE Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161181159) |
+| 721 | Wise | Senior Backend Engineer - Personal and Business Pricing | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160151269) |
+| 722 | Wise | Senior Backend Engineer - Risk Domain | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158104619) |
+| 723 | Wise | Senior Brand Designer (Web) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166986671) |
+| 724 | Wise | Senior Business Development Manager, Nordics | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167002358) |
+| 725 | Wise | Senior Company Secretarial Assistant - Risk governance | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164823339) |
+| 726 | Wise | Senior Creative Planner | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165089010) |
+| 727 | Wise | Senior Data Analyst - CRM Analytics | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166219150) |
+| 728 | Wise | Senior Data Analyst - Growth | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166785) |
+| 729 | Wise | Senior Data Analyst - Operations | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029584) |
+| 730 | Wise | Senior Digital Analyst (Data Activation) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156834059) |
+| 731 | Wise | Senior II/Lead Software Engineer - Global KYC and Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158567420) |
+| 732 | Wise | Senior Implementation Manager, Pricing | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000149587979) |
+| 733 | Wise | Senior Java Software Engineer II - Continuous Delivery (CD) | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158575329) |
+| 734 | Wise | Senior Legal Counsel (Corporate) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159624469) |
+| 735 | Wise | Senior Presales Consultant | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000159910079) |
+| 736 | Wise | Senior Procurement Lead - People & Workplace | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164067292) |
+| 737 | Wise | Senior Product Analytics Manager - Online Platforms | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155188539) |
+| 738 | Wise | Senior Product Compliance & Risk Manager UK (Tax and Investments) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166939299) |
+| 739 | Wise | Senior Product Compliance Manager - AI | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163557562) |
+| 740 | Wise | Senior Product Compliance Manager - FinCrime Risk Assessment  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167214277) |
+| 741 | Wise | Senior Product Data Analyst - WISE Platform - Send for Partners | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165987350) |
+| 742 | Wise | Senior Product Designer - Verification | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165005539) |
+| 743 | Wise | Senior Product Engineer II | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000155715740) |
+| 744 | Wise | Senior Product Manager - AML Investigator Experience | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166200864) |
+| 745 | Wise | Senior Product Manager - API Experience & Security - WISE Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161110019) |
+| 746 | Wise | Senior Product Manager, Wise Platform Fincrime | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164279159) |
+| 747 | Wise | Senior Salesforce Administrator | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161092589) |
+| 748 | Wise | Senior Security Engineer | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161757701) |
+| 749 | Wise | Senior Software Developer - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166482919) |
+| 750 | Wise | Senior Software Developer II - Consumer Onboarding  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000150224809) |
+| 751 | Wise | Senior Software Developer II - Wise for Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157081419) |
+| 752 | Wise | Senior Software Developer for Cash Management Team  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157078812) |
+| 753 | Wise | Senior Software Engineer - AML - Java | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000156558804) |
+| 754 | Wise | Senior Software Engineer - Wise Platform | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167036220) |
+| 755 | Wise | Senior Software Engineer I -  Finance Data Assurance  | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166456209) |
+| 756 | Wise | Senior Software Engineer I - Account Integrity  | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158101614) |
+| 757 | Wise | Senior Software Engineer I - KYC & Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166209769) |
+| 758 | Wise | Senior Software Engineer I - Product Eligibility | London, England, United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000166008109) |
+| 759 | Wise | Senior Software Engineer I - Wise for Enterprise - Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000157078266) |
+| 760 | Wise | Senior Software Engineer II - Account Integrity | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162049114) |
+| 761 | Wise | Senior Software Engineer II - Cash Management | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167035482) |
+| 762 | Wise | Senior Software Engineer II - Risk Control & Governance | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167534824) |
+| 763 | Wise | Senior Software Engineer II - Wise for Banks | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000167033986) |
+| 764 | Wise | Senior Technical Product Manager - API Experience & Security | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000161181469) |
+| 765 | Wise | Senior iOS Engineer II - Account Mobile | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000164186399) |
+| 766 | Wise | Senior/Principal Implementation Manager - Servicing (Fincrime) | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000158075535) |
+| 767 | Wise | Staff Content Designer, Fincrime - AUP | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000165006579) |
+| 768 | Wise | Staff Product Designer – Tooling Platform  | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000163216250) |
+| 769 | Wise | Staff Software Engineer  - Consumer Onboarding | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000162609829) |
+| 770 | Wise | WFM Operations Partner Senior Lead | London, , United Kingdom | [Apply](https://jobs.smartrecruiters.com/Wise/744000149038409) |
+| 771 | Yext | Customer Education Specialist (German/English) | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8463306) |
+| 772 | Yext | Platform Consultant (Bilingual - English/German) | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8413771) |
+| 773 | Yext | RVP, Enterprise Sales | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8261307) |
+| 774 | Yext | Sales Coordinator | London, UK | [Apply](https://job-boards.greenhouse.io/yext/jobs/8138243) |
+| 775 | Zopa | Customer Care Specialist | London | [Apply](https://jobs.lever.co/zopa/88a1a923-31c6-4d68-a69a-5cb9d5468bd5) |
+| 776 | Zopa | Customer Service Specialist | Manchester | [Apply](https://jobs.lever.co/zopa/97bf47d7-27a4-442a-a145-d45464b964eb) |
+| 777 | Zopa | Delivery Manager | London | [Apply](https://jobs.lever.co/zopa/f9d9e8f2-00b7-4aba-8008-0ad51a6529e8) |
+| 778 | Zopa | Director of Engineering | London | [Apply](https://jobs.lever.co/zopa/f43d5c6a-7306-4a83-b72f-81cf7d1f68eb) |
+| 779 | Zopa | Engineering Manager - Manchester | Manchester | [Apply](https://jobs.lever.co/zopa/d3a3061f-d36f-4bd6-88b0-f049094f4f8d) |
+| 780 | Zopa | Financial Crime Specialist - Transaction Monitoring | Manchester | [Apply](https://jobs.lever.co/zopa/5a109e8b-fa8d-42ff-b68e-99b09c43aba6) |
+| 781 | Zopa | Financial Crime Specialist - Transaction Monitoring | London | [Apply](https://jobs.lever.co/zopa/8b7e0769-893f-4abb-9120-bd7bf449000d) |
+| 782 | Zopa | Financial Reporting Manager | London | [Apply](https://jobs.lever.co/zopa/024a0b9e-fcfa-494a-b969-b49d07222495) |
+| 783 | Zopa | Head of 1st Line Financial Crime Risk | London | [Apply](https://jobs.lever.co/zopa/fe7e5bd5-21e7-4006-8d5f-f5187875144d) |
+| 784 | Zopa | Head of Fraud Operations | London | [Apply](https://jobs.lever.co/zopa/4c6d6363-6243-45bc-b18a-3f4666e98c1c) |
+| 785 | Zopa | Head of Product Security | London | [Apply](https://jobs.lever.co/zopa/e6dce041-cb95-40b0-9331-6ccaeb2dd93d) |
+| 786 | Zopa | Lead Android Engineer | London | [Apply](https://jobs.lever.co/zopa/e957637c-dd90-4996-b337-aa1cf2d6fcb8) |
+| 787 | Zopa | Lead Product Designer - AI | London | [Apply](https://jobs.lever.co/zopa/ff978122-4118-4a79-8a47-8f3c5cbf0e6f) |
+| 788 | Zopa | Lead iOS Engineer | London | [Apply](https://jobs.lever.co/zopa/db63d6d3-fe04-411d-ab70-ad18336a0be8) |
+| 789 | Zopa | People Operations Manager | London | [Apply](https://jobs.lever.co/zopa/23aff048-befa-4a8b-b440-eab9ef68483c) |
+| 790 | Zopa | Process Automation & AI Lead | London | [Apply](https://jobs.lever.co/zopa/795859dc-ecef-4985-9c7c-e5d0993f2ca1) |
+| 791 | Zopa | Regional Account Manager Auto (North West) | London | [Apply](https://jobs.lever.co/zopa/bf869670-698d-4779-9ffb-896f2e9a6311) |
+| 792 | Zopa | Senior Android Engineer | London | [Apply](https://jobs.lever.co/zopa/0c5025d8-983f-4200-9050-57d4d29b7592) |
+| 793 | Zopa | Senior Credit Strategy Analyst | London | [Apply](https://jobs.lever.co/zopa/f27694a9-9aed-43a5-8aa5-d0effa612d33) |
+| 794 | Zopa | Senior Data Analyst (Fraud & Financial Crime) | London | [Apply](https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0) |
+| 795 | Zopa | Senior Platform Engineer - Cloud Infrastructure | London | [Apply](https://jobs.lever.co/zopa/33ed6dc4-4578-4737-8409-d843e7847aad) |
+| 796 | Zopa | Senior Platform Engineer - DevX | London | [Apply](https://jobs.lever.co/zopa/fa7fb06e-39e3-4327-a4e1-1a3cd537f1aa) |
+| 797 | Zopa | Senior Product Manager, Payments | London | [Apply](https://jobs.lever.co/zopa/9e307b89-f9a3-46a4-a9d3-f61c6d39ac9e) |
+| 798 | Zopa | Senior WFM Manager | London | [Apply](https://jobs.lever.co/zopa/0aaa6d04-d3d7-4b6a-9f62-e0a22b4a8ab7) |
+| 799 | Zopa | Senior iOS Engineer | London | [Apply](https://jobs.lever.co/zopa/2b2281d3-bd5b-474a-a932-33414180e2c2) |
+| 800 | Zopa | Staff Security Engineer | London | [Apply](https://jobs.lever.co/zopa/0c6a0beb-b7c2-4c66-9027-844dbc945594) |
 
 ---
 
@@ -839,58 +838,58 @@ Found **77** UK match(es) with score >= 3.
 | 13 | Trainline | Data Scientist | London | 3 | [Apply](https://jobs.ashbyhq.com/trainline/ce591ff8-7272-4e1a-8a61-1769e0342249) | title match: 'data scientist' |
 | 14 | Trainline | Senior Data Scientist | London | 3 | [Apply](https://jobs.ashbyhq.com/trainline/f1181e4f-8df4-41f6-a1d6-2ca1fd620ab7) | title match: 'data scientist' |
 | 15 | Trainline | Data Analyst | London | 3 | [Apply](https://jobs.ashbyhq.com/trainline/39083534-885a-429a-b051-c685b27047ab) | title match: 'data analyst' |
-| 16 | Ocado Technology | Senior Data Analyst  | Hatfield, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=4987733101&gh_jid=4987733101) | title match: 'data analyst' |
-| 17 | Ocado Technology | Senior Data Scientist  | London, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5008443101&gh_jid=5008443101) | title match: 'data scientist' |
-| 18 | Notion | Manager, Forward Deployed Engineer | London, United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/notion/0439c4a6-7a8e-4ffa-8cfd-28ce373acbd5) | title match: 'forward deployed' |
-| 19 | Notion | Forward Deployed Architect | London, United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/notion/7a044182-7787-47cd-b8eb-18ebf5642ed4) | title match: 'forward deployed' |
-| 20 | ASOS | Applied Scientist (Machine Learning) | London, England, United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167920738) | title match: 'applied scientist' |
-| 21 | ASOS | Senior Data Scientist | London, England, United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167918110) | title match: 'data scientist' |
-| 22 | ASOS | Senior Applied Scientist | London, England, United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167226811) | title match: 'applied scientist' |
-| 23 | Databricks | AI Forward Deployed Engineer (AI FDE - All levels) | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002) | title match: 'forward deployed' |
-| 24 | Databricks | Delivery Solutions Architect  | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8742059002) | title match: 'solutions architect' |
-| 25 | Databricks | Forward Deployed Engineer | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) | title match: 'forward deployed' |
-| 26 | Databricks | Forward Deployed Engineer - Emerging Enterprise & DNB | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8439047002) | title match: 'forward deployed' |
-| 27 | Databricks | Forward Deployed Engineering - Senior Architect | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8656202002) | title match: 'forward deployed' |
-| 28 | Databricks | Forward Deployed Software Engineering Manager | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002) | title match: 'forward deployed' |
-| 29 | Databricks | Lead Solutions Architect - Generative AI (EMEA Emerging DNB) | Remote - United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002) | title match: 'solutions architect' |
-| 30 | Databricks | Senior Engagement Manager, Forward Deployed Engineering | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002) | title match: 'forward deployed' |
-| 31 | Databricks | Senior Forward Deployed Engineer | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002) | title match: 'forward deployed' |
-| 32 | Databricks | Senior Manager, AI Forward Deployed Engineering (AI FDE) - London | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002) | title match: 'forward deployed' |
-| 33 | Databricks | Senior Product Specialist Partner Solutions Architect | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8895472002) | title match: 'solutions architect' |
-| 34 | Databricks | Senior Solutions Architect (Banking, Financial Services) | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8682362002) | title match: 'solutions architect' |
-| 35 | Databricks | Senior Solutions Architect (Growth Accounts - All sectors) x 2 New Roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8939557002) | title match: 'solutions architect' |
-| 36 | Databricks | Senior Solutions Architect - Retail / CPG x3 new roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8936408002) | title match: 'solutions architect' |
-| 37 | Databricks | Senior Solutions Architect (Transport) | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7642125002) | title match: 'solutions architect' |
-| 38 | Databricks | Senior Solutions Engineer | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8958318002) | title match: 'solutions engineer' |
-| 39 | Databricks | Senior Technical Program Manager, Forward Deployed Engineering | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8982643002) | title match: 'forward deployed' |
-| 40 | Databricks | Solutions Architect (Growth Accounts - All sectors) x 2 New Roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8952359002) | title match: 'solutions architect' |
-| 41 | Databricks | Solutions Architect - Lakebase, OLTP | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8568015002) | title match: 'solutions architect' |
-| 42 | Databricks | Solutions Architect (Media, Entertainment and Agencies) x2 New roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8733726002) | title match: 'solutions architect' |
-| 43 | Databricks | Solutions Architect - Travel, Transport, Hospitality & Logistics | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8936413002) | title match: 'solutions architect' |
-| 44 | MongoDB | Senior Solutions Architect | London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8419310) | title match: 'solutions architect' |
-| 45 | MongoDB | Senior Solutions Architect | London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8345848) | title match: 'solutions architect' |
-| 46 | MongoDB | Senior Solutions Architect - Application Modernisation | Cork, Ireland; Dublin; London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8401912) | title match: 'solutions architect' |
-| 47 | MongoDB | Senior Solutions Architect - (Real-Time Analytics Specialist) | Great Britain; London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8438421) | title match: 'solutions architect' |
-| 48 | Zopa | Senior Data Analyst (Fraud & Financial Crime) | London | 3 | [Apply](https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0) | title match: 'data analyst' |
-| 49 | Wise | Lead Product Analyst | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000167641799) | title match: 'product analyst' |
-| 50 | Wise | Lead Data Scientist - ML Research Lab | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000166291229) | title match: 'data scientist' |
-| 51 | Wise | Senior Data Analyst - CRM Analytics | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000166219150) | title match: 'data analyst' |
-| 52 | Wise | Senior Data Analyst - Growth | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166785) | title match: 'data analyst' |
-| 53 | Wise | Lead Data Analyst - FinCrime Operations | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166089) | title match: 'data analyst' |
-| 54 | Wise | Lead Data Scientist - Agentic AI / AML  | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000159590339) | title match: 'data scientist' |
-| 55 | Wise | Lead Product Analyst - FinCrime | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000155548425) | title match: 'product analyst' |
-| 56 | Wise | Senior Data Analyst - Operations | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029584) | title match: 'data analyst' |
-| 57 | Wise | Lead Data Analyst - Total Service (Operations) | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029184) | title match: 'data analyst' |
-| 58 | Wise | Product Analytics Manager - Liquidity (Investments) | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000113454827) | title match: 'product analytics' |
-| 59 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed' |
-| 60 | Palantir | Forward Deployed Software Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850) | title match: 'forward deployed' |
-| 61 | Palantir | Forward Deployed Software Engineer - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152) | title match: 'forward deployed' |
-| 62 | Palantir | Forward Deployed Software Engineer, Internship - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) | title match: 'forward deployed' |
-| 63 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | title match: 'forward deployed' |
-| 64 | Supabase | Developer Relations Engineer (London, UK) | Remote, London UK | 3 | [Apply](https://jobs.ashbyhq.com/supabase/1acade7a-0b80-4c6c-9253-7c27a165739d) | title match: 'developer relations' |
-| 65 | Cohere | Solutions Architect, UK | United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | title match: 'solutions architect' |
-| 66 | Elastic | Senior Developer Advocate | United Kingdom | 3 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8283720&gh_jid=8283720) | title match: 'developer advocate' |
-| 67 | Replit | Forward Deployed Engineer (UK) | London Office | 3 | [Apply](https://jobs.ashbyhq.com/replit/f32821e3-8b65-4565-b12f-3a2f3e399fb9) | title match: 'forward deployed' |
+| 16 | Zopa | Senior Data Analyst (Fraud & Financial Crime) | London | 3 | [Apply](https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0) | title match: 'data analyst' |
+| 17 | Ocado Technology | Senior Data Analyst  | Hatfield, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=4987733101&gh_jid=4987733101) | title match: 'data analyst' |
+| 18 | Ocado Technology | Senior Data Scientist  | London, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5008443101&gh_jid=5008443101) | title match: 'data scientist' |
+| 19 | Notion | Manager, Forward Deployed Engineer | London, United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/notion/0439c4a6-7a8e-4ffa-8cfd-28ce373acbd5) | title match: 'forward deployed' |
+| 20 | Notion | Forward Deployed Architect | London, United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/notion/7a044182-7787-47cd-b8eb-18ebf5642ed4) | title match: 'forward deployed' |
+| 21 | MongoDB | Senior Solutions Architect | London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8345848) | title match: 'solutions architect' |
+| 22 | MongoDB | Senior Solutions Architect | London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8419310) | title match: 'solutions architect' |
+| 23 | MongoDB | Senior Solutions Architect - Application Modernisation | Cork, Ireland; Dublin; London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8401912) | title match: 'solutions architect' |
+| 24 | MongoDB | Senior Solutions Architect - (Real-Time Analytics Specialist) | Great Britain; London | 3 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8438421) | title match: 'solutions architect' |
+| 25 | Databricks | AI Forward Deployed Engineer (AI FDE - All levels) | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002) | title match: 'forward deployed' |
+| 26 | Databricks | Delivery Solutions Architect  | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8742059002) | title match: 'solutions architect' |
+| 27 | Databricks | Forward Deployed Engineer | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) | title match: 'forward deployed' |
+| 28 | Databricks | Forward Deployed Engineer - Emerging Enterprise & DNB | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8439047002) | title match: 'forward deployed' |
+| 29 | Databricks | Forward Deployed Engineering - Senior Architect | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8656202002) | title match: 'forward deployed' |
+| 30 | Databricks | Forward Deployed Software Engineering Manager | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002) | title match: 'forward deployed' |
+| 31 | Databricks | Lead Solutions Architect - Generative AI (EMEA Emerging DNB) | Remote - United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002) | title match: 'solutions architect' |
+| 32 | Databricks | Senior Engagement Manager, Forward Deployed Engineering | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002) | title match: 'forward deployed' |
+| 33 | Databricks | Senior Forward Deployed Engineer | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002) | title match: 'forward deployed' |
+| 34 | Databricks | Senior Manager, AI Forward Deployed Engineering (AI FDE) - London | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002) | title match: 'forward deployed' |
+| 35 | Databricks | Senior Product Specialist Partner Solutions Architect | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8895472002) | title match: 'solutions architect' |
+| 36 | Databricks | Senior Solutions Architect (Banking, Financial Services) | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8682362002) | title match: 'solutions architect' |
+| 37 | Databricks | Senior Solutions Architect (Growth Accounts - All sectors) x 2 New Roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8939557002) | title match: 'solutions architect' |
+| 38 | Databricks | Senior Solutions Architect - Retail / CPG x3 new roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8936408002) | title match: 'solutions architect' |
+| 39 | Databricks | Senior Solutions Architect (Transport) | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=7642125002) | title match: 'solutions architect' |
+| 40 | Databricks | Senior Solutions Engineer | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8958318002) | title match: 'solutions engineer' |
+| 41 | Databricks | Senior Technical Program Manager, Forward Deployed Engineering | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8982643002) | title match: 'forward deployed' |
+| 42 | Databricks | Solutions Architect (Growth Accounts - All sectors) x 2 New Roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8952359002) | title match: 'solutions architect' |
+| 43 | Databricks | Solutions Architect - Lakebase, OLTP | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8568015002) | title match: 'solutions architect' |
+| 44 | Databricks | Solutions Architect (Media, Entertainment and Agencies) x2 New roles | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8733726002) | title match: 'solutions architect' |
+| 45 | Databricks | Solutions Architect - Travel, Transport, Hospitality & Logistics | London, United Kingdom | 3 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8936413002) | title match: 'solutions architect' |
+| 46 | ASOS | Applied Scientist (Machine Learning) | London, England, United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167920738) | title match: 'applied scientist' |
+| 47 | ASOS | Senior Data Scientist | London, England, United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167918110) | title match: 'data scientist' |
+| 48 | ASOS | Senior Applied Scientist | London, England, United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167226811) | title match: 'applied scientist' |
+| 49 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed' |
+| 50 | Palantir | Forward Deployed Software Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850) | title match: 'forward deployed' |
+| 51 | Palantir | Forward Deployed Software Engineer - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152) | title match: 'forward deployed' |
+| 52 | Palantir | Forward Deployed Software Engineer, Internship - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) | title match: 'forward deployed' |
+| 53 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | title match: 'forward deployed' |
+| 54 | Supabase | Developer Relations Engineer (London, UK) | Remote, London UK | 3 | [Apply](https://jobs.ashbyhq.com/supabase/1acade7a-0b80-4c6c-9253-7c27a165739d) | title match: 'developer relations' |
+| 55 | Cohere | Solutions Architect, UK | United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | title match: 'solutions architect' |
+| 56 | Replit | Forward Deployed Engineer (UK) | London Office | 3 | [Apply](https://jobs.ashbyhq.com/replit/f32821e3-8b65-4565-b12f-3a2f3e399fb9) | title match: 'forward deployed' |
+| 57 | Elastic | Senior Developer Advocate | United Kingdom | 3 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8283720&gh_jid=8283720) | title match: 'developer advocate' |
+| 58 | Wise | Lead Product Analyst | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000167641799) | title match: 'product analyst' |
+| 59 | Wise | Lead Data Scientist - ML Research Lab | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000166291229) | title match: 'data scientist' |
+| 60 | Wise | Senior Data Analyst - CRM Analytics | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000166219150) | title match: 'data analyst' |
+| 61 | Wise | Senior Data Analyst - Growth | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166785) | title match: 'data analyst' |
+| 62 | Wise | Lead Data Analyst - FinCrime Operations | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166089) | title match: 'data analyst' |
+| 63 | Wise | Lead Data Scientist - Agentic AI / AML  | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000159590339) | title match: 'data scientist' |
+| 64 | Wise | Lead Product Analyst - FinCrime | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000155548425) | title match: 'product analyst' |
+| 65 | Wise | Senior Data Analyst - Operations | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029584) | title match: 'data analyst' |
+| 66 | Wise | Lead Data Analyst - Total Service (Operations) | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000134029184) | title match: 'data analyst' |
+| 67 | Wise | Product Analytics Manager - Liquidity (Investments) | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000113454827) | title match: 'product analytics' |
 | 68 | OpenAI | Applied AI Engineering Manager, Startups | Greenfield | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b) | title match: 'applied ai' |
 | 69 | OpenAI | Manager, Forward Deployed Engineering - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560) | title match: 'forward deployed' |
 | 70 | OpenAI | Forward Deployed Engineer (FDE), Life Sciences - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023) | title match: 'forward deployed' |
@@ -906,8 +905,8 @@ Found **77** UK match(es) with score >= 3.
 
 ## Summary
 
-- **Total UK jobs:** 870
-- **New UK jobs:** 801
+- **Total UK jobs:** 869
+- **New UK jobs:** 800
 - **Top UK matches (score >= 3):** 77
 - **Unknown ATS companies:** 18
 
