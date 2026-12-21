@@ -96,7 +96,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-16T09:25:08Z"
+    "posted_at": "2026-12-21T04:33:39Z"
   },
   {
     "rank": 8,
@@ -110,7 +110,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T20:26:08Z"
+    "posted_at": "2026-12-21T04:44:07Z"
   },
   {
     "rank": 9,
@@ -124,7 +124,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T19:24:10Z"
+    "posted_at": "2026-12-21T03:59:48Z"
   },
   {
     "rank": 10,
@@ -138,7 +138,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T20:08:06Z"
+    "posted_at": "2026-12-21T04:29:21Z"
   },
   {
     "rank": 11,
@@ -152,7 +152,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T20:00:39Z"
+    "posted_at": "2026-12-21T04:23:18Z"
   },
   {
     "rank": 12,
@@ -166,7 +166,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T20:14:19Z"
+    "posted_at": "2026-12-21T04:33:47Z"
   },
   {
     "rank": 13,
@@ -180,7 +180,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T19:36:44Z"
+    "posted_at": "2026-12-21T04:08:53Z"
   },
   {
     "rank": 14,
@@ -194,7 +194,7 @@
     "intent_delta": 4,
     "match_reason": "+3 title match: 'forward deployed'",
     "intent_reasons": "boost: forward deployed (+4)",
-    "posted_at": "2026-12-15T20:33:25Z"
+    "posted_at": "2026-12-21T04:51:05Z"
   },
   {
     "rank": 15,
@@ -209,7 +209,7 @@
     "match_reason": "+3 title match: 'data scientist'; +1 keyword: 'experiment'; +1 keyword: 'experimentation'; +1 keyword: 'causal'; +1 keyword: 'a/b'; -2 exclude kw: 'platform'",
     "intent_reasons": "boost: experimentation (+3); boost: causal (+2); boost: growth (+1); boost: product (+1); penalty: risk (-2); penalty: compliance (-3)",
     "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.&lt;/p&gt;\n&lt;p&gt;The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&amp;nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. &lt;a href=&quot;https://www.youtube.com/watch?v=OuZIb5zszQI&quot;&gt;Co-create the future with us&lt;/a&gt; as we build technology that transforms how the world develops software.&lt;/p&gt;\n&lt;p&gt;*&lt;em&gt;Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and d",
-    "posted_at": "2026-12-18T16:06:59Z"
+    "posted_at": "2026-12-21T12:32:48Z"
   },
   {
     "rank": 16,
