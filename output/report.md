@@ -1,10 +1,10 @@
 # Job Aggregation Report
 
-**Run ID:** `8711dcedde93`
-**Timestamp:** 2026-12-25T16:23:21Z
+**Run ID:** `b22d15e954c6`
+**Timestamp:** 2026-12-26T15:35:57Z
 **Companies processed:** 133
-**Total jobs found:** 11620
-**New jobs this run:** 10514
+**Total jobs found:** 11544
+**New jobs this run:** 10443
 
 ---
 
@@ -796,9 +796,9 @@ Found **71** UK match(es) with score >= 3.
 | 9 | GitLab | Data Scientist, Enterprise Analytics | Remote, United Kingdom | 5 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8963786002) | title match: 'data scientist'; keyword: 'experiment'; keyword: 'experimentation' (+3 more) |
 | 10 | Stripe | Manager, Solutions Architecture | London | 3 | [Apply](https://stripe.com/jobs/search?gh_jid=8336705) | title match: 'solutions architect' |
 | 11 | Stripe | Specialist Solutions Architect, Fraud & Risk | London, UK | 3 | [Apply](https://stripe.com/jobs/search?gh_jid=8331445) | title match: 'solutions architect' |
-| 12 | Coinbase | Senior Data Scientist, Product  | Remote - UK | 3 | [Apply](https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668) | title match: 'data scientist' |
-| 13 | Ocado Technology | Senior Data Analyst  | Hatfield, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=4987733101&gh_jid=4987733101) | title match: 'data analyst' |
-| 14 | Ocado Technology | Senior Data Scientist  | London, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5008443101&gh_jid=5008443101) | title match: 'data scientist' |
+| 12 | Ocado Technology | Senior Data Analyst  | Hatfield, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=4987733101&gh_jid=4987733101) | title match: 'data analyst' |
+| 13 | Ocado Technology | Senior Data Scientist  | London, United Kingdom | 3 | [Apply](https://careers.ocadogroup.com/jobs/details?gh_jid=5008443101&gh_jid=5008443101) | title match: 'data scientist' |
+| 14 | Coinbase | Senior Data Scientist, Product  | Remote - UK | 3 | [Apply](https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668) | title match: 'data scientist' |
 | 15 | Trainline | Data Scientist | London | 3 | [Apply](https://jobs.ashbyhq.com/trainline/ce591ff8-7272-4e1a-8a61-1769e0342249) | title match: 'data scientist' |
 | 16 | Trainline | Senior Data Scientist | London | 3 | [Apply](https://jobs.ashbyhq.com/trainline/f1181e4f-8df4-41f6-a1d6-2ca1fd620ab7) | title match: 'data scientist' |
 | 17 | Trainline | Data Analyst | London | 3 | [Apply](https://jobs.ashbyhq.com/trainline/39083534-885a-429a-b051-c685b27047ab) | title match: 'data analyst' |
@@ -834,28 +834,28 @@ Found **71** UK match(es) with score >= 3.
 | 47 | Wise | Senior Data Analyst - Growth | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000160166785) | title match: 'data analyst' |
 | 48 | Wise | Lead Product Analyst - FinCrime | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000155548425) | title match: 'product analyst' |
 | 49 | Wise | Product Analytics Manager - Liquidity (Investments) | London, , United Kingdom | 3 | [Apply](https://jobs.smartrecruiters.com/Wise/744000113454827) | title match: 'product analytics' |
-| 50 | Zopa | Applied AI Analyst (Mid & Senior) - Transaction Enrichment | London | 3 | [Apply](https://jobs.lever.co/zopa/6d624de1-afcb-4e03-8cd8-40c55f8178d9) | title match: 'applied ai' |
-| 51 | Zopa | Senior Data Analyst (Fraud & Financial Crime) | London | 3 | [Apply](https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0) | title match: 'data analyst' |
-| 52 | Vanta | Senior Solutions Engineer, AI Security (EMEA) | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/vanta/988bc3ad-5136-4b64-88dc-b3c75029d8f9) | title match: 'solutions engineer' |
-| 53 | Supabase | Developer Relations Engineer (London, UK) | Remote, London UK | 3 | [Apply](https://jobs.ashbyhq.com/supabase/1acade7a-0b80-4c6c-9253-7c27a165739d) | title match: 'developer relations' |
-| 54 | Replit | Forward Deployed Engineer (UK) | London Office | 3 | [Apply](https://jobs.ashbyhq.com/replit/f32821e3-8b65-4565-b12f-3a2f3e399fb9) | title match: 'forward deployed' |
-| 55 | Cohere | Solutions Architect, UK | United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | title match: 'solutions architect' |
-| 56 | Elastic | Senior Developer Advocate | United Kingdom | 3 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8283720&gh_jid=8283720) | title match: 'developer advocate' |
-| 57 | OpenAI | Applied AI Engineering Manager, Startups | Greenfield | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b) | title match: 'applied ai' |
-| 58 | OpenAI | Manager, Forward Deployed Engineering - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560) | title match: 'forward deployed' |
-| 59 | OpenAI | Forward Deployed Engineer (FDE), Life Sciences - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023) | title match: 'forward deployed' |
-| 60 | OpenAI | Applied AI Engineer, Digital Natives | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294) | title match: 'applied ai' |
-| 61 | OpenAI | Forward Deployed Engineer - London (Spanish-speaking) | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706) | title match: 'forward deployed' |
-| 62 | OpenAI | Forward Deployed Engineer - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/cf83e70e-6949-480f-ad97-df0f22cd0283) | title match: 'forward deployed' |
-| 63 | OpenAI | Applied AI Delivery Lead - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85) | title match: 'applied ai' |
-| 64 | OpenAI | Applied AI Engineering Manager, Startups | Core | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/ceca6916-b8d8-42cc-a32a-c27e06744b31) | title match: 'applied ai' |
-| 65 | OpenAI | Forward Deployed Engineer (FDE), Cyber - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4) | title match: 'forward deployed' |
-| 66 | OpenAI | Applied AI Engineer, Plugins | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb) | title match: 'applied ai' |
-| 67 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed' |
-| 68 | Palantir | Forward Deployed Software Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850) | title match: 'forward deployed' |
-| 69 | Palantir | Forward Deployed Software Engineer - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152) | title match: 'forward deployed' |
-| 70 | Palantir | Forward Deployed Software Engineer, Internship - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) | title match: 'forward deployed' |
-| 71 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | title match: 'forward deployed' |
+| 50 | Palantir | Forward Deployed AI Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798) | title match: 'forward deployed' |
+| 51 | Palantir | Forward Deployed Software Engineer | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850) | title match: 'forward deployed' |
+| 52 | Palantir | Forward Deployed Software Engineer - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152) | title match: 'forward deployed' |
+| 53 | Palantir | Forward Deployed Software Engineer, Internship - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf) | title match: 'forward deployed' |
+| 54 | Palantir | Forward Deployed Software Engineer, New Grad - UK Government | London, United Kingdom | 3 | [Apply](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a) | title match: 'forward deployed' |
+| 55 | Supabase | Developer Relations Engineer (London, UK) | Remote, London UK | 3 | [Apply](https://jobs.ashbyhq.com/supabase/1acade7a-0b80-4c6c-9253-7c27a165739d) | title match: 'developer relations' |
+| 56 | Vanta | Senior Solutions Engineer, AI Security (EMEA) | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/vanta/988bc3ad-5136-4b64-88dc-b3c75029d8f9) | title match: 'solutions engineer' |
+| 57 | Cohere | Solutions Architect, UK | United Kingdom | 3 | [Apply](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | title match: 'solutions architect' |
+| 58 | Replit | Forward Deployed Engineer (UK) | London Office | 3 | [Apply](https://jobs.ashbyhq.com/replit/f32821e3-8b65-4565-b12f-3a2f3e399fb9) | title match: 'forward deployed' |
+| 59 | Elastic | Senior Developer Advocate | United Kingdom | 3 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8283720&gh_jid=8283720) | title match: 'developer advocate' |
+| 60 | OpenAI | Applied AI Engineering Manager, Startups | Greenfield | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/c0586c46-6b10-482f-af1c-a5b7eb196b3b) | title match: 'applied ai' |
+| 61 | OpenAI | Manager, Forward Deployed Engineering - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/52b96704-5944-4ade-9f0f-27438cd5b560) | title match: 'forward deployed' |
+| 62 | OpenAI | Forward Deployed Engineer (FDE), Life Sciences - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023) | title match: 'forward deployed' |
+| 63 | OpenAI | Applied AI Engineer, Digital Natives | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294) | title match: 'applied ai' |
+| 64 | OpenAI | Forward Deployed Engineer - London (Spanish-speaking) | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/7ce64627-b273-48e1-b3bc-ef4be0444706) | title match: 'forward deployed' |
+| 65 | OpenAI | Forward Deployed Engineer - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/cf83e70e-6949-480f-ad97-df0f22cd0283) | title match: 'forward deployed' |
+| 66 | OpenAI | Applied AI Delivery Lead - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85) | title match: 'applied ai' |
+| 67 | OpenAI | Applied AI Engineering Manager, Startups | Core | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/ceca6916-b8d8-42cc-a32a-c27e06744b31) | title match: 'applied ai' |
+| 68 | OpenAI | Forward Deployed Engineer (FDE), Cyber - London | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4) | title match: 'forward deployed' |
+| 69 | OpenAI | Applied AI Engineer, Plugins | London, UK | 3 | [Apply](https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb) | title match: 'applied ai' |
+| 70 | Zopa | Applied AI Analyst (Mid & Senior) - Transaction Enrichment | London | 3 | [Apply](https://jobs.lever.co/zopa/6d624de1-afcb-4e03-8cd8-40c55f8178d9) | title match: 'applied ai' |
+| 71 | Zopa | Senior Data Analyst (Fraud & Financial Crime) | London | 3 | [Apply](https://jobs.lever.co/zopa/b8ba48cd-1cd7-4d77-8581-04d4b3c35fd0) | title match: 'data analyst' |
 
 ---
 
