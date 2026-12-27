@@ -1,9 +1,9 @@
 # Diff Report
 
-**Run ID:** `b22d15e954c6`
-**Timestamp:** 2026-12-26T15:35:57Z
+**Run ID:** `218f192e34e7`
+**Timestamp:** 2026-12-27T15:58:28Z
 **Previous run:** 2026-04-12T11:38:48Z
-**New jobs this run:** 10443
+**New jobs this run:** 10449
 
 ---
 
@@ -18,8 +18,8 @@ Found **637** new high-scoring job(s).
 | 3 | OpenAI | Data Scientist, Experimentation Partnerships | San Francisco | 8 | [Apply](https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b) | title match: 'data scientist'; title match: 'experimentation'; keyword: 'experiment' (+1 more) |
 | 4 | Monzo | Staff Data Scientist | Barcelona; Cardiff, London or Remote (UK); London 🇬🇧 | 7 | [Apply](https://job-boards.greenhouse.io/monzo/jobs/8232732) | title match: 'data scientist'; keyword: 'experiment'; keyword: 'experimentation' (+2 more) |
 | 5 | Gusto | Revenue Data Scientist | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 7 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8039553) | title match: 'data scientist'; keyword: 'incrementality'; keyword: 'experiment' (+5 more) |
-| 6 | Notion | Applied AI Architect, Enterprise | San Francisco, California | 6 | [Apply](https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5) | title match: 'applied ai'; title match: 'ai architect' |
-| 7 | Databricks | Applied AI Architect | United States | 6 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002) | title match: 'applied ai'; title match: 'ai architect' |
+| 6 | Databricks | Applied AI Architect | United States | 6 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002) | title match: 'applied ai'; title match: 'ai architect' |
+| 7 | Notion | Applied AI Architect, Enterprise | San Francisco, California | 6 | [Apply](https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5) | title match: 'applied ai'; title match: 'ai architect' |
 | 8 | Ramp | AI Solutions Engineer | New York, NY (HQ) | 6 | [Apply](https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919) | title match: 'solutions engineer'; title match: 'ai solutions' |
 | 9 | Ramp | Software Engineer, Forward Deployed, AI Solutions | New York, NY (HQ) | 6 | [Apply](https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27) | title match: 'forward deployed'; title match: 'ai solutions' |
 | 10 | OpenAI | Founding Data Scientist Lead, Forward Deployed Engineering | San Francisco | 6 | [Apply](https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c) | title match: 'data scientist'; title match: 'forward deployed' |
@@ -45,7 +45,7 @@ Found **637** new high-scoring job(s).
 
 ## New UK Jobs
 
-Found **699** new UK posting(s) not in top matches.
+Found **698** new UK posting(s) not in top matches.
 
 | # | Company | Title | Location | Score | Link |
 |---|---------|-------|----------|-------|------|
@@ -90,13 +90,13 @@ Found **699** new UK posting(s) not in top matches.
 | 39 | ASOS | Senior Machine Learning Engineer (Software Engineering & ML Platform) | London, England, United Kingdom | -7 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167924699) |
 | 40 | ASOS | Senior Product Designer (Mobile) | London, England, United Kingdom | 0 | [Apply](https://jobs.smartrecruiters.com/ASOS/744000167617294) |
 
-... and 659 more not shown
+... and 658 more not shown
 
 ---
 
 ## Other New Jobs
 
-Found **9107** other new posting(s).
+Found **9114** other new posting(s).
 
 | # | Company | Title | Location | Score | Link |
 |---|---------|-------|----------|-------|------|
@@ -120,23 +120,23 @@ Found **9107** other new posting(s).
 | 18 | Block (Square) | Business Development Rep Associate | Seattle, WA, United States of America | -5 | [Apply](http://block.xyz/careers/jobs/5232005008?gh_jid=5232005008) |
 | 19 | Block (Square) | Business Development Rep Associate, New York City | New York, NY, United States of America | -5 | [Apply](http://block.xyz/careers/jobs/5232008008?gh_jid=5232008008) |
 | 20 | Block (Square) | Business Development Rep Manager | Toronto, Ontario, Canada | -5 | [Apply](http://block.xyz/careers/jobs/5485686008?gh_jid=5485686008) |
-| 21 | Block (Square) | Business Development Representative | Sydney, Australia | -5 | [Apply](http://block.xyz/careers/jobs/5481026008?gh_jid=5481026008) |
-| 22 | Block (Square) | Business Development Representative | Melbourne, Australia | -5 | [Apply](http://block.xyz/careers/jobs/5481027008?gh_jid=5481027008) |
+| 21 | Block (Square) | Business Development Representative | Melbourne, Australia | -5 | [Apply](http://block.xyz/careers/jobs/5481027008?gh_jid=5481027008) |
+| 22 | Block (Square) | Business Development Representative | Sydney, Australia | -5 | [Apply](http://block.xyz/careers/jobs/5481026008?gh_jid=5481026008) |
 | 23 | Block (Square) | Business Development Representative | Tokyo, Japan | -5 | [Apply](http://block.xyz/careers/jobs/5021176008?gh_jid=5021176008) |
 | 24 | Block (Square) | Chargé de Compte PME | Toronto, Ontario, Canada | 0 | [Apply](http://block.xyz/careers/jobs/5428323008?gh_jid=5428323008) |
 | 25 | Block (Square) | Chief Compliance Officer, Cash App Investing | Bay Area, CA, United States of America | 0 | [Apply](http://block.xyz/careers/jobs/5431065008?gh_jid=5431065008) |
 
-... and 9082 more not shown
+... and 9089 more not shown
 
 ---
 
 ## Summary
 
-- **Total new jobs:** 10443
+- **Total new jobs:** 10449
 - **Top matches (score ≥ 3):** 637
   - of which UK: 63
-- **New UK jobs (other):** 699
-- **Other new jobs:** 9107
+- **New UK jobs (other):** 698
+- **Other new jobs:** 9114
 
 ---
 _Generated by job-aggregator diff mode_
